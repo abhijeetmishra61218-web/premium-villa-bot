@@ -275,7 +275,7 @@
           "name": "1 Month",
           "price": "$15",
           "image": "AgACAgUAAxkBAAIRMWo3pVowo45bvCz1kRzNUBB1f6kAAyYTaxvz7sBV696gib89O7MBAAMCAAN5AAM8BA",
-          "stock": 0,
+          "stock": -1,
           "paused": false,
           "warranty": 1
         },
